@@ -69,9 +69,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -3682,17 +3682,17 @@ Exact Partition Function | Exact Global MAP
 loto7_4740_k101.csv
 VALIDACIJA | NLL 16.54793379
 TEST       | NLL 16.54770126
-NEXT       | 08 11 22 23 26 33 37
+NEXT       | 08 x 22 y 26 z 37
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.54890277
 TEST       | NLL 16.54769397
-NEXT       | 08 25 26 33 34 35 38
+NEXT       | 08 x 26 y 34 z 38
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.54828571
 TEST       | NLL 16.54653159
-NEXT       | 02 04 18 26 29 34 36
+NEXT       | 02 x 18 y 29 z 36
 
 ==================================================================
 """
